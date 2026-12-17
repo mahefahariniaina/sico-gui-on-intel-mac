@@ -1,0 +1,27 @@
+{
+  "task": "What is the battery level? Answer with a number only.",
+  "final_screen": "home",
+  "goal_reached": false,
+  "total_seconds": 21.1,
+  "steps": [
+    {
+      "step": 1,
+      "screen": "home",
+      "summary": "Battery level is 82.",
+      "action": {
+        "action_type": "answer",
+        "text": "82"
+      },
+      "seconds": 21.1,
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 1842,
+        "total_tokens": 1904,
+        "prompt_tokens_details": {
+          "cached_tokens": 1165
+        }
+      },
+      "raw": "The screenshot shows the Settings screen with the Battery option visible, displaying \"82%\". This matches the task requirement to report the battery level as a number.<summary>Battery level is 82.</summary>\n<tool_call>{\"action_type\":\"answer\",\"text\":\"82\"}</tool_call>"
+    }
+  ]
+}

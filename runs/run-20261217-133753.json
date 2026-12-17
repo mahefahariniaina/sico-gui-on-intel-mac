@@ -1,0 +1,81 @@
+{
+  "task": "Turn on Wi-Fi",
+  "final_screen": "network_on",
+  "goal_reached": true,
+  "total_seconds": 62.9,
+  "steps": [
+    {
+      "step": 1,
+      "screen": "home",
+      "summary": "",
+      "action": {
+        "action_type": "click",
+        "coordinate": [
+          319,
+          220
+        ]
+      },
+      "seconds": 19.7,
+      "usage": {
+        "completion_tokens": 52,
+        "prompt_tokens": 1834,
+        "total_tokens": 1886,
+        "prompt_tokens_details": {
+          "cached_tokens": 1165
+        }
+      },
+      "raw": "The screenshot shows the Settings app with 'Network & internet' listed. I need to click on 'Network & internet' to access Wi-Fi settings.<tool_call>{\"action_type\":\"click\",\"coordinate\":[319,220]}</tool_call>",
+      "pixel": [
+        172,
+        264
+      ],
+      "hit": "Network & internet"
+    },
+    {
+      "step": 2,
+      "screen": "network",
+      "summary": "Wi-Fi is currently off. I'll click the toggle to turn it on.",
+      "action": {
+        "action_type": "click",
+        "coordinate": [
+          898,
+          172
+        ]
+      },
+      "seconds": 22.6,
+      "usage": {
+        "completion_tokens": 74,
+        "prompt_tokens": 1839,
+        "total_tokens": 1913,
+        "prompt_tokens_details": {
+          "cached_tokens": 1165
+        }
+      },
+      "raw": "The user wants to turn on Wi-Fi. I can see the Wi-Fi toggle is currently off. I need to click it to turn it on.<summary>Wi-Fi is currently off. I'll click the toggle to turn it on.</summary>\n<tool_call>{\"action_type\":\"click\",\"coordinate\":[898,172]}</tool_call>",
+      "pixel": [
+        485,
+        206
+      ],
+      "hit": "Wi-Fi"
+    },
+    {
+      "step": 3,
+      "screen": "network_on",
+      "summary": "Wi-Fi is on and connected.",
+      "action": {
+        "action_type": "status",
+        "goal_status": "complete"
+      },
+      "seconds": 20.6,
+      "usage": {
+        "completion_tokens": 54,
+        "prompt_tokens": 1859,
+        "total_tokens": 1913,
+        "prompt_tokens_details": {
+          "cached_tokens": 1165
+        }
+      },
+      "raw": "The screenshot shows Wi-Fi is already enabled, connected to Tana-Office-5G. The task is complete.<summary>Wi-Fi is on and connected.</summary>\n<tool_call>{\"action_type\":\"status\",\"goal_status\":\"complete\"}</tool_call>"
+    }
+  ]
+}
